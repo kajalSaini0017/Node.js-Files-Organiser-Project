@@ -24,7 +24,7 @@ This is a simple Node.js utility that restores files from specific category fold
 
 2. Open a terminal in the project folder:
    ```bash
-   cd "files organiser Project"
+   cd "Node.js-Files-Organiser-Project"
    ```
 
 3. Run the script:
